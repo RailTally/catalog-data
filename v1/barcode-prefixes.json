@@ -1,0 +1,55 @@
+{
+  "prefixes": [
+    {
+      "prefix": "0022899",
+      "length": 13,
+      "manufacturerKey": "mfr:bachmann",
+      "scaleKeys": [],
+      "numberStart": 7,
+      "numberLength": 5,
+      "numberFormat": null
+    },
+    {
+      "prefix": "0695140",
+      "length": 13,
+      "manufacturerKey": "mfr:micro-trains",
+      "scaleKeys": [],
+      "numberStart": null,
+      "numberLength": null,
+      "numberFormat": null
+    },
+    {
+      "prefix": "0724771",
+      "length": 13,
+      "manufacturerKey": "mfr:woodland-scenics",
+      "scaleKeys": [],
+      "numberStart": null,
+      "numberLength": null,
+      "numberFormat": null
+    },
+    {
+      "prefix": "0797534",
+      "length": 13,
+      "manufacturerKey": "mfr:athearn",
+      "scaleKeys": [
+        "scale:ho",
+        "scale:n"
+      ],
+      "numberStart": 7,
+      "numberLength": 5,
+      "numberFormat": null
+    },
+    {
+      "prefix": "4949727",
+      "length": 13,
+      "manufacturerKey": "mfr:kato",
+      "scaleKeys": [
+        "scale:n",
+        "scale:ho"
+      ],
+      "numberStart": null,
+      "numberLength": null,
+      "numberFormat": null
+    }
+  ]
+}

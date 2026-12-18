@@ -1,7 +1,38 @@
 {
   "version": "v1",
-  "generatedAt": "2026-12-03T01:45:07.189Z",
-  "products": 0,
-  "files": [],
-  "licences": []
+  "generatedAt": "2026-12-18T03:01:47.061Z",
+  "products": 115,
+  "withdrawn": 0,
+  "files": [
+    {
+      "path": "cc0/all.jsonl.gz",
+      "licence": "CC0-1.0",
+      "scale": null,
+      "products": 115,
+      "bytes": 5108,
+      "sha256": "f61d09eca41cd036543d86a3739989ec25c217563d7344035e60f6036491b634"
+    },
+    {
+      "path": "cc0/n.jsonl.gz",
+      "licence": "CC0-1.0",
+      "scale": "n",
+      "products": 115,
+      "bytes": 5108,
+      "sha256": "f61d09eca41cd036543d86a3739989ec25c217563d7344035e60f6036491b634"
+    }
+  ],
+  "licences": [
+    {
+      "licence": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "products": 115
+    }
+  ],
+  "series": [],
+  "barcodePrefixes": {
+    "path": "barcode-prefixes.json",
+    "rules": 5,
+    "bytes": 1138,
+    "sha256": "de62cfc4083fa7f3f2423e92b5e0cd322fe7a41c1e3c32bfe2d5c4ee495dc709"
+  }
 }
