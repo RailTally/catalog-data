@@ -1,31 +1,31 @@
 {
   "version": "v1",
-  "generatedAt": "2026-12-18T03:01:47.061Z",
-  "products": 115,
+  "generatedAt": "2026-12-19T03:02:12.602Z",
+  "products": 118,
   "withdrawn": 0,
   "files": [
     {
       "path": "cc0/all.jsonl.gz",
       "licence": "CC0-1.0",
       "scale": null,
-      "products": 115,
-      "bytes": 5108,
-      "sha256": "f61d09eca41cd036543d86a3739989ec25c217563d7344035e60f6036491b634"
+      "products": 118,
+      "bytes": 5368,
+      "sha256": "5881ee5a8a5e09db10c181311ea7a898781fdc4f4f9f1227761dbcf384768167"
     },
     {
       "path": "cc0/n.jsonl.gz",
       "licence": "CC0-1.0",
       "scale": "n",
-      "products": 115,
-      "bytes": 5108,
-      "sha256": "f61d09eca41cd036543d86a3739989ec25c217563d7344035e60f6036491b634"
+      "products": 118,
+      "bytes": 5368,
+      "sha256": "5881ee5a8a5e09db10c181311ea7a898781fdc4f4f9f1227761dbcf384768167"
     }
   ],
   "licences": [
     {
       "licence": "CC0-1.0",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "products": 115
+      "products": 118
     }
   ],
   "series": [],
